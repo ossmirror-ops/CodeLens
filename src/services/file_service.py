@@ -125,7 +125,11 @@ class FileService:
             '.pytest_cache',
             '.coverage',
             '*.tmp',
-            '*.temp'
+            '*.temp',
+            'data',
+            'Data',
+            '.data',
+            '*.md'
         ]
 
     def _get_include_extensions_from_config(self):

@@ -73,7 +73,8 @@
       "cache", ".cache",
       "coverage", ".coverage",
       "docs/_build", "site",
-      "src/config", "config"
+      "src/config", "config",
+      "data", "Data", ".data"
     ],
     "smart_filtering": {
       "enabled": true,
